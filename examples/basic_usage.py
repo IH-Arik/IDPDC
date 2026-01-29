@@ -2,6 +2,9 @@
 Basic usage example for IDPDC plant disease classification.
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import torch
 from src.models import ModelFactory
 from src.data import create_plant_village_dataloaders, TransformFactory

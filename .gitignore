@@ -96,7 +96,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -148,7 +147,6 @@ models/saved/
 !data/sample_images/*.jpg
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -170,3 +168,9 @@ Thumbs.db
 *.xlsx
 *.xls
 !data/annotations/*.csv
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
